@@ -1,0 +1,12 @@
+{
+  "name": "openclaw-plugin-searxng",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin: web_search via self-hosted SearXNG",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "openclaw": {
+    "extensions": ["./index.js"]
+  }
+}

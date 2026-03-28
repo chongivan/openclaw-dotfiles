@@ -1,0 +1,28 @@
+{
+  "id": "searxng",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "description": "SearXNG instance URL",
+        "default": "http://localhost:8080"
+      },
+      "maxResults": {
+        "type": "number",
+        "description": "Default maximum results to return",
+        "default": 10,
+        "minimum": 1,
+        "maximum": 50
+      },
+      "timeoutMs": {
+        "type": "number",
+        "description": "Request timeout in milliseconds",
+        "default": 15000,
+        "minimum": 1000,
+        "maximum": 60000
+      }
+    }
+  }
+}
